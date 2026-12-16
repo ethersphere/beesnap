@@ -29,7 +29,7 @@
     "verify:registry": "TS_NODE_PROJECT=tsconfig.hardhat.json npx hardhat run scripts/verify_registry.ts --network gnosis"
   },
   "dependencies": {
-    "next": "14.2.15",
+    "next": "15.5.29",
     "react": "^18",
     "react-dom": "^18"
   },
@@ -39,8 +39,8 @@
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-ethers": "^3.0.8",
-    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
-    "@nomicfoundation/hardhat-verify": "^2.0.13",
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
+    "@nomicfoundation/hardhat-verify": "^3.1.6",
     "@types/node": "^20.17.30",
     "@types/react": "^18",
     "@types/react-dom": "^18",
@@ -49,8 +49,8 @@
     "eslint-config-next": "14.2.15",
     "eslint-config-prettier": "^10.1.3",
     "ethers": "^6.13.7",
-    "hardhat": "^2.23.0",
-    "hardhat-deploy": "^1.0.2",
+    "hardhat": "^3.25.0",
+    "hardhat-deploy": "^2.7.1",
     "prettier": "^3.5.3",
     "typescript": "^5"
   }
